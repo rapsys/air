@@ -5,10 +5,12 @@ framework:
 
     # Note that the session will be started ONLY if you read or write from it.
     session:
-        isolate_attributes: true
+        #isolate_attributes: true
 
     #esi: true
     #fragments: true
+    property_info:
+        with_constructor_extractor: false
 
 when@test:
     framework:
